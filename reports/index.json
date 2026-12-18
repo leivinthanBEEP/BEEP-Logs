@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261217-181251-u5gu",
+      "title": "Brit Brit Brit",
+      "commanders": [
+        "Brit Brit Brit"
+      ],
+      "guild": {
+        "id": "883A6BAD-038A-F111-BB16-027555657585",
+        "name": "Mechanics R For Cars",
+        "tag": "BEEP"
+      },
+      "dateStart": "2026-12-18T02:12:51.000Z",
+      "dateEnd": "2026-12-18T04:36:23.470Z",
+      "dateLabel": "12/17/2026, 6:12:51 PM - 12/17/2026, 8:36:23 PM",
+      "url": "https://leivinthanbeep.github.io/BEEP-Logs/?report=20261217-181251-u5gu",
+      "publishedBy": "leivinthanBEEP",
+      "summary": {
+        "borderlandsPct": 0.8529411764705882,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 20,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 9,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 5,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 38
+      }
+    },
+    {
       "id": "20261210-181602-h4yy",
       "title": "Brit Brit Brit",
       "commanders": [
